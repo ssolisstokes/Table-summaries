@@ -1,3 +1,11 @@
+# ignore these
+*.Rproj
+*.R
+*data/
+*scripts/
+*.Rmd
+*table-summaries_utah-gm_files/
+
 # History files
 .Rhistory
 .Rapp.history
